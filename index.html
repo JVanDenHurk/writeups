@@ -1,120 +1,664 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Technical Writeups & Tutorials | Justin Van Den Hurk</title>
+  <meta name="color-scheme" content="light" />
+
+  <title>Technical Writeups &amp; Research | Justin Van Den Hurk</title>
+
+  <meta name="description" content="Independent technical writeups, cybersecurity research, digital forensics, infrastructure engineering and practical tutorials by Justin Van Den Hurk." />
+  <meta name="keywords" content="cybersecurity, malware analysis, digital forensics, OSINT, cloud engineering, Azure, infrastructure, system administration, CTF, technical research" />
+  <meta name="author" content="Justin Van Den Hurk" />
+
+  <meta property="og:title" content="Technical Writeups &amp; Research" />
+  <meta property="og:description" content="Independent technical research, cybersecurity investigations, infrastructure engineering and practical tutorials." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://writeup.justinvandenhurk.au/" />
+
+  <link rel="canonical" href="https://writeup.justinvandenhurk.au/" />
   <link rel="stylesheet" href="assets/style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <meta name="description" content="Comprehensive technical writeups, tutorials, and guides covering cybersecurity, system administration, virtualization, and technology implementations.">
-  <meta name="keywords" content="tutorials, writeups, cybersecurity, system administration, proxmox, virtualization, CTF, penetration testing, technical guides">
-  <meta name="author" content="Justin Van Den Hurk">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 </head>
+
 <body>
-  <div class="container" id="overthewire">
+
+  <div class="container">
+
+    <!-- Site Navigation -->
+    <div class="site-header">
+
+      <a href="./" class="site-brand">
+        Justin Van Den Hurk
+      </a>
+
+      <div class="site-links">
+
+        <a href="https://justinvandenhurk.au/">
+          Portfolio
+        </a>
+
+        <a href="https://github.com/jvandenhurk"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Page Introduction -->
     <header>
-      <h1>Technical Writeups</h1>
-      <p class="subtitle">Tutorials and Guides</p>
+
+      <h1>Technical Writeups &amp; Research</h1>
+
+      <p class="subtitle">
+        Independent technical research, cybersecurity investigations,
+        infrastructure engineering and practical tutorials.
+      </p>
+
     </header>
 
+
     <main>
-      <section>
-        
+
+      <!-- Search -->
+      <div class="search-container">
+
+        <label for="search-input" class="sr-only">
+          Search writeups
+        </label>
+
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search writeups..."
+          autocomplete="off"
+        />
+
+      </div>
+
+
+      <!-- Category Filters -->
+      <div class="category-filters"
+           role="group"
+           aria-label="Filter writeups by category">
+
+        <button
+          type="button"
+          class="filter-btn active"
+          data-category="all"
+          aria-pressed="true">
+          All Writeups
+        </button>
+
+        <button
+          type="button"
+          class="filter-btn"
+          data-category="security"
+          aria-pressed="false">
+          Security Research
+        </button>
+
+        <button
+          type="button"
+          class="filter-btn"
+          data-category="forensics"
+          aria-pressed="false">
+          Forensics &amp; OSINT
+        </button>
+
+        <button
+          type="button"
+          class="filter-btn"
+          data-category="ctf"
+          aria-pressed="false">
+          CTF Walkthroughs
+        </button>
+
+        <button
+          type="button"
+          class="filter-btn"
+          data-category="infrastructure"
+          aria-pressed="false">
+          Infrastructure &amp; Cloud
+        </button>
+
+        <button
+          type="button"
+          class="filter-btn"
+          data-category="tutorials"
+          aria-pressed="false">
+          Tutorials
+        </button>
+
+      </div>
+
+
+      <!-- Writeup Listings -->
+      <section aria-label="Published writeups">
+
         <div class="bullet-list">
-          <ul>
-            <li>
+
+          <ul id="writeup-list">
+
+
+            <!-- HTB Expressway -->
+            <li
+              data-category="ctf"
+              data-tags="hackthebox linux vpn ike ipsec sudo cve privilege escalation penetration testing">
+
               <article>
-                <h3><a href="./writeups/expressway.html">HTB Expressway</a></h3>
-                <p class="text-muted">Published: October 3, 2025</p>
-                <p>HackTheBox machine featuring IKE/IPSec aggressive mode exploitation, Pre-Shared Key cracking, and CVE-2025-32463 sudo privilege escalation. Learn VPN security assessment, network protocol analysis, and exploiting modern sudo vulnerabilities for complete system compromise.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · Hack The Box
+                </span>
+
+                <h3>
+                  <a href="./writeups/expressway.html">
+                    HTB Expressway
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-10-03">
+                    October 3, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A security assessment covering IKE/IPsec aggressive
+                  mode, pre-shared key cracking, VPN security and
+                  CVE-2025-32463 sudo privilege escalation.
+                </p>
+
+                <a href="./writeups/expressway.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- HTB Conversor -->
+            <li
+              data-category="ctf"
+              data-tags="hackthebox linux xxe xslt sqlite needrestart cve web security">
+
               <article>
-                <h3><a href="./writeups/conversor.html">HTB Conversor</a></h3>
-                <p class="text-muted">Published: October 2, 2025</p>
-                <p>HackTheBox machine featuring XXE injection, XSLT exploitation, SQLite database enumeration, and CVE-2024-48990 needrestart privilege escalation.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · Hack The Box
+                </span>
+
+                <h3>
+                  <a href="./writeups/conversor.html">
+                    HTB Conversor
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-10-02">
+                    October 2, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A technical walkthrough covering XML external entity
+                  injection, XSLT exploitation, SQLite database
+                  enumeration and CVE-2024-48990 needrestart
+                  privilege escalation.
+                </p>
+
+                <a href="./writeups/conversor.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Investigating Windows -->
+            <li
+              data-category="forensics"
+              data-tags="tryhackme windows digital forensics incident response dfir event logs credential dumping web shell">
+
               <article>
-                <h3><a href="./writeups/investigating-windows.html">Investigating Windows</a></h3>
-                <p class="text-muted">Published: September 30, 2025</p>
-                <p>Windows digital forensics and incident response challenge covering event log analysis, credential dumping detection, web shell identification, and network forensics.</p>
+
+                <span class="article-category">
+                  Digital Forensics · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/investigating-windows.html">
+                    Investigating Windows
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-30">
+                    September 30, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A Windows digital forensics and incident response
+                  investigation covering event log analysis,
+                  credential dumping detection, web shell
+                  identification and network forensics.
+                </p>
+
+                <a href="./writeups/investigating-windows.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- OhSINT -->
+            <li
+              data-category="forensics"
+              data-tags="tryhackme osint metadata exif geolocation wifi social media investigation">
+
               <article>
-                <h3><a href="./writeups/ohsint.html">OhSINT</a></h3>
-                <p class="text-muted">Published: September 29, 2025</p>
-                <p>Open Source Intelligence challenge demonstrating EXIF metadata analysis, cross-platform username tracking, WiFi geolocation, and social media investigation.</p>
+
+                <span class="article-category">
+                  OSINT · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/ohsint.html">
+                    OhSINT
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-29">
+                    September 29, 2025
+                  </time>
+                </div>
+
+                <p>
+                  An open-source intelligence investigation
+                  demonstrating EXIF metadata analysis,
+                  cross-platform username tracking, Wi-Fi
+                  geolocation and social media research.
+                </p>
+
+                <a href="./writeups/ohsint.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- RootMe -->
+            <li
+              data-category="ctf"
+              data-tags="tryhackme linux php file upload web security reverse shell suid">
+
               <article>
-                <h3><a href="./writeups/rootme.html">RootMe</a></h3>
-                <p class="text-muted">Published: September 28, 2025</p>
-                <p>Web application security challenge featuring file upload bypass techniques, PHP reverse shell deployment, and SUID privilege escalation.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/rootme.html">
+                    RootMe
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-28">
+                    September 28, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A web application security challenge exploring
+                  file upload vulnerabilities, PHP reverse shells
+                  and Linux SUID privilege escalation.
+                </p>
+
+                <a href="./writeups/rootme.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Basic Pentesting -->
+            <li
+              data-category="ctf"
+              data-tags="tryhackme penetration testing linux smb ssh enumeration authentication">
+
               <article>
-                <h3><a href="./writeups/basic-pentesting.html">Basic Pentesting</a></h3>
-                <p class="text-muted">Published: September 27, 2025</p>
-                <p>Foundational penetration testing walkthrough covering network enumeration, SMB exploitation, SSH brute forcing, and SSH key cracking.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/basic-pentesting.html">
+                    Basic Pentesting
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-27">
+                    September 27, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A foundational penetration testing walkthrough
+                  covering network enumeration, SMB security,
+                  SSH authentication weaknesses and SSH key
+                  analysis.
+                </p>
+
+                <a href="./writeups/basic-pentesting.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Mr Robot -->
+            <li
+              data-category="ctf"
+              data-tags="tryhackme wordpress linux web security reconnaissance password hashes suid">
+
               <article>
-                <h3><a href="./writeups/mr-robot.html">Mr Robot CTF</a></h3>
-                <p class="text-muted">Published: September 26, 2025</p>
-                <p>WordPress exploitation challenge covering reconnaissance, reverse shell deployment, hash cracking, and SUID privilege escalation.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/mr-robot.html">
+                    Mr Robot CTF
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-26">
+                    September 26, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A WordPress security challenge covering
+                  reconnaissance, web application exploitation,
+                  password hash analysis and Linux privilege
+                  escalation.
+                </p>
+
+                <a href="./writeups/mr-robot.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Pickle Rick -->
+            <li
+              data-category="ctf"
+              data-tags="tryhackme linux web security command injection reconnaissance privilege escalation">
+
               <article>
-                <h3><a href="./writeups/pickle-rick.html">Pickle Rick</a></h3>
-                <p class="text-muted">Published: September 20, 2025</p>
-                <p>Web exploitation challenge walkthrough covering reconnaissance, command injection, and privilege escalation techniques.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/pickle-rick.html">
+                    Pickle Rick
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-20">
+                    September 20, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A web security challenge exploring
+                  reconnaissance, command injection and
+                  Linux privilege escalation techniques.
+                </p>
+
+                <a href="./writeups/pickle-rick.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Sakura -->
+            <li
+              data-category="forensics"
+              data-tags="tryhackme osint digital forensics metadata cryptocurrency blockchain geolocation investigation">
+
               <article>
-                <h3><a href="./writeups/Sakura.html">Sakura Room</a></h3>
-                <p class="text-muted">Published: September 18, 2025</p>
-                <p>Complete OSINT investigation walkthrough using digital forensics and open-source intelligence techniques.</p>
+
+                <span class="article-category">
+                  OSINT · TryHackMe
+                </span>
+
+                <h3>
+                  <a href="./writeups/Sakura.html">
+                    Sakura Room
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-09-18">
+                    September 18, 2025
+                  </time>
+                </div>
+
+                <p>
+                  An open-source intelligence investigation
+                  covering metadata extraction, cross-platform
+                  research, cryptocurrency analysis and
+                  geographical intelligence.
+                </p>
+
+                <a href="./writeups/Sakura.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Bandit -->
+            <li
+              data-category="ctf tutorials"
+              data-tags="overthewire linux bash ssh command line filesystem permissions fundamentals">
+
               <article>
-                <h3><a href="./writeups/bandit.html">Bandit Wargame</a></h3>
-                <p class="text-muted">Published: April 24, 2025</p>
-                <p>Comprehensive walkthrough of the Bandit wargame focusing on essential Linux command-line skills, SSH usage, file system navigation, and permission management.</p>
+
+                <span class="article-category">
+                  Linux Fundamentals · OverTheWire
+                </span>
+
+                <h3>
+                  <a href="./writeups/bandit.html">
+                    Bandit Wargame
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-04-24">
+                    April 24, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A comprehensive Linux fundamentals walkthrough
+                  covering command-line operations, SSH,
+                  filesystem navigation, file permissions
+                  and essential system administration concepts.
+                </p>
+
+                <a href="./writeups/bandit.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
-            <li>
+
+
+            <!-- Leviathan -->
+            <li
+              data-category="ctf"
+              data-tags="overthewire linux binary analysis privilege escalation wargame">
+
               <article>
-                <h3><a href="./writeups/leviathan.html">Leviathan Challenge</a></h3>
-                <p class="text-muted">Published: April 14, 2025</p>
-                <p>Step-by-step solution for the Leviathan wargame series.</p>
+
+                <span class="article-category">
+                  CTF Walkthrough · OverTheWire
+                </span>
+
+                <h3>
+                  <a href="./writeups/leviathan.html">
+                    Leviathan Challenge
+                  </a>
+                </h3>
+
+                <div class="article-meta">
+                  <time datetime="2025-04-14">
+                    April 14, 2025
+                  </time>
+                </div>
+
+                <p>
+                  A step-by-step walkthrough of the Leviathan
+                  wargame series, exploring Linux security
+                  and binary analysis fundamentals.
+                </p>
+
+                <a href="./writeups/leviathan.html"
+                   class="read-more">
+                  Read writeup &rarr;
+                </a>
+
               </article>
+
             </li>
+
+
           </ul>
+
         </div>
+
+
+        <!-- Empty Search Results -->
+        <div id="no-results"
+             class="no-results"
+             role="status"
+             hidden>
+
+          <h3>No writeups found</h3>
+
+          <p>
+            Try a different search term or select another category.
+          </p>
+
+        </div>
+
       </section>
-      <div id="pagination" class="pagination" aria-label="Pagination"></div>
+
+
+      <!-- Pagination -->
+      <div
+        id="pagination"
+        class="pagination"
+        role="navigation"
+        aria-label="Writeup pagination">
+      </div>
+
     </main>
 
+
+    <!-- Footer -->
     <footer>
+
       <p>
-        Created by <a href="https://github.com/jvandenhurk" target="_blank" rel="noopener noreferrer">Justin Van Den Hurk</a>
-        • 
-        <a href="https://github.com/jvandenhurk" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        Technical Writeups &amp; Research
       </p>
+
+      <p>
+        Created by Justin Van Den Hurk
+      </p>
+
+      <p>
+
+        <a href="https://justinvandenhurk.au/">
+          Portfolio
+        </a>
+
+        &nbsp;&middot;&nbsp;
+
+        <a href="https://github.com/jvandenhurk"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub
+        </a>
+
+        &nbsp;&middot;&nbsp;
+
+        <a href="https://www.linkedin.com/in/justin-tom-van-den-hurk/"
+           target="_blank"
+           rel="noopener noreferrer">
+          LinkedIn
+        </a>
+
+      </p>
+
     </footer>
+
   </div>
-  <script src="assets/scripts.js"></script>
+
+  <script src="assets/scripts.js" defer></script>
+
 </body>
 </html>
