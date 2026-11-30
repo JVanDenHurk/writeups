@@ -374,10 +374,39 @@ header .subtitle {
   margin-bottom: 0.75rem;
 }
 
+.bullet-list .article-meta .text-muted {
+  margin-bottom: 0;
+  font-size: inherit;
+}
+
 
 /* ==========================================================
    08. Article Metadata & Categories
    ========================================================== */
+
+   /* Research Status */
+
+.research-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.625rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.research-status[data-status="active"] {
+  background-color: var(--warning-bg);
+  color: var(--warning-text);
+  border: 1px solid #f7e290;
+}
+
+.research-status[data-status="complete"] {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid #bbf7d0;
+}
 
 .article-category {
   display: block;
